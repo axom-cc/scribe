@@ -1,3 +1,3 @@
 # Scribe
 
-A utility built around Whisper to handle voice transcription and command activation.
+A CLI utility built around Whisper to transcribe speech and run commands.
